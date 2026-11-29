@@ -1,0 +1,15 @@
+{
+  "id": "org.personal.mdblist.stremio",
+  "version": "1.0.0",
+  "name": "Mis Listas MDBList",
+  "description": "Catálogos dinámicos desde MDBList actualizados diariamente",
+  "resources": ["catalog"],
+  "types": ["movie", "series"],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "sci_fi_shows",
+      "name": "Sci-Fi Shows"
+    }
+  ]
+}
