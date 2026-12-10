@@ -106,6 +106,13 @@
       "poster": "https://images.metahub.space/poster/small/tt17220216/img"
     },
     {
+      "id": "tt14903834",
+      "type": "series",
+      "name": "Class of '09",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt14903834/img"
+    },
+    {
       "id": "tt14759574",
       "type": "series",
       "name": "Mrs. Davis",
@@ -162,18 +169,18 @@
       "poster": "https://images.metahub.space/poster/small/tt8291284/img"
     },
     {
-      "id": "tt10623646",
-      "type": "series",
-      "name": "Paper Girls",
-      "releaseInfo": "2022",
-      "poster": "https://images.metahub.space/poster/small/tt10623646/img"
-    },
-    {
       "id": "tt11897688",
       "type": "series",
       "name": "The Resort",
       "releaseInfo": "2022",
       "poster": "https://images.metahub.space/poster/small/tt11897688/img"
+    },
+    {
+      "id": "tt10623646",
+      "type": "series",
+      "name": "Paper Girls",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/small/tt10623646/img"
     },
     {
       "id": "tt13944138",
@@ -323,18 +330,18 @@
       "poster": "https://images.metahub.space/poster/small/tt8134186/img"
     },
     {
-      "id": "tt10234362",
-      "type": "series",
-      "name": "Avenue 5",
-      "releaseInfo": "2020",
-      "poster": "https://images.metahub.space/poster/small/tt10234362/img"
-    },
-    {
       "id": "tt9460858",
       "type": "series",
       "name": "The Barrier",
       "releaseInfo": "2020",
       "poster": "https://images.metahub.space/poster/small/tt9460858/img"
+    },
+    {
+      "id": "tt10234362",
+      "type": "series",
+      "name": "Avenue 5",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/small/tt10234362/img"
     },
     {
       "id": "tt9151230",
@@ -344,18 +351,18 @@
       "poster": "https://images.metahub.space/poster/small/tt9151230/img"
     },
     {
-      "id": "tt7949218",
-      "type": "series",
-      "name": "See",
-      "releaseInfo": "2019",
-      "poster": "https://images.metahub.space/poster/small/tt7949218/img"
-    },
-    {
       "id": "tt7772588",
       "type": "series",
       "name": "For All Mankind",
       "releaseInfo": "2019",
       "poster": "https://images.metahub.space/poster/small/tt7772588/img"
+    },
+    {
+      "id": "tt7949218",
+      "type": "series",
+      "name": "See",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt7949218/img"
     },
     {
       "id": "tt9686194",
@@ -596,13 +603,6 @@
       "poster": "https://images.metahub.space/poster/small/tt6038584/img"
     },
     {
-      "id": "tt5651844",
-      "type": "series",
-      "name": "Travelers",
-      "releaseInfo": "2016",
-      "poster": "https://images.metahub.space/poster/small/tt5651844/img"
-    },
-    {
       "id": "tt4695530",
       "type": "series",
       "name": "People of Earth",
@@ -610,11 +610,11 @@
       "poster": "https://images.metahub.space/poster/small/tt4695530/img"
     },
     {
-      "id": "tt4520992",
+      "id": "tt5651844",
       "type": "series",
-      "name": "Falling Water",
+      "name": "Travelers",
       "releaseInfo": "2016",
-      "poster": "https://images.metahub.space/poster/small/tt4520992/img"
+      "poster": "https://images.metahub.space/poster/small/tt5651844/img"
     },
     {
       "id": "tt0475784",
@@ -631,18 +631,18 @@
       "poster": "https://images.metahub.space/poster/small/tt4378456/img"
     },
     {
-      "id": "tt4146128",
-      "type": "series",
-      "name": "Childhood's End",
-      "releaseInfo": "2015",
-      "poster": "https://images.metahub.space/poster/small/tt4146128/img"
-    },
-    {
       "id": "tt3230854",
       "type": "series",
       "name": "The Expanse",
       "releaseInfo": "2015",
       "poster": "https://images.metahub.space/poster/small/tt3230854/img"
+    },
+    {
+      "id": "tt4146128",
+      "type": "series",
+      "name": "Childhood's End",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/small/tt4146128/img"
     },
     {
       "id": "tt4337894",
@@ -1009,18 +1009,18 @@
       "poster": "https://images.metahub.space/poster/small/tt0305011/img"
     },
     {
-      "id": "tt0320038",
-      "type": "series",
-      "name": "John Doe",
-      "releaseInfo": "2002",
-      "poster": "https://images.metahub.space/poster/small/tt0320038/img"
-    },
-    {
       "id": "tt0303461",
       "type": "series",
       "name": "Firefly",
       "releaseInfo": "2002",
       "poster": "https://images.metahub.space/poster/small/tt0303461/img"
+    },
+    {
+      "id": "tt0320038",
+      "type": "series",
+      "name": "John Doe",
+      "releaseInfo": "2002",
+      "poster": "https://images.metahub.space/poster/small/tt0320038/img"
     },
     {
       "id": "tt0290966",
