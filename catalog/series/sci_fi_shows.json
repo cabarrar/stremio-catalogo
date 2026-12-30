@@ -36,6 +36,13 @@
       "poster": "https://images.metahub.space/poster/small/tt32140872/img"
     },
     {
+      "id": "tt32252887",
+      "type": "series",
+      "name": "Bait",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt32252887/img"
+    },
+    {
       "id": "tt31314791",
       "type": "series",
       "name": "The Copenhagen Test",
@@ -643,13 +650,6 @@
       "name": "You, Me and the Apocalypse",
       "releaseInfo": "2015",
       "poster": "https://images.metahub.space/poster/small/tt4337894/img"
-    },
-    {
-      "id": "tt3556944",
-      "type": "series",
-      "name": "Heroes Reborn",
-      "releaseInfo": "2015",
-      "poster": "https://images.metahub.space/poster/small/tt3556944/img"
     },
     {
       "id": "tt4192782",
